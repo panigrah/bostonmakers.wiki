@@ -1,4 +1,4 @@
-[<img width="400" alt="Circular Saw" src="https://github.com/user-attachments/assets/cc9fff3d-b1e1-407c-9e07-2a93d996f570"/>](https://github.com/user-attachments/assets/cc9fff3d-b1e1-407c-9e07-2a93d996f570)
+[<img width="400" alt="Circular Saw" src="https://github.com/user-attachments/assets/cc9fff3d-b1e1-407c-9e07-2a93d996f570" align="right"/>](https://github.com/user-attachments/assets/cc9fff3d-b1e1-407c-9e07-2a93d996f570)
 
 [Manufacturer Details](https://youtu.be/LJMaMNGmq-w?si=O-momgY3qbymRqw2)
 
