@@ -1,4 +1,4 @@
-![IMG_0505](https://github.com/user-attachments/assets/6dc1f721-f4ac-45c0-9d93-40c87a3639d8)
+<img src="https://github.com/user-attachments/assets/6dc1f721-f4ac-45c0-9d93-40c87a3639d8" width="400" align="right" />
 
 From Gemini
 
