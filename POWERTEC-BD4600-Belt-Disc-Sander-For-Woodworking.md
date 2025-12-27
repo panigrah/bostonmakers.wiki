@@ -1,4 +1,4 @@
-![IMG_0502](https://github.com/user-attachments/assets/96d9641f-8e84-4b31-b5b6-f3a2ccd290da)
+<img src="https://github.com/user-attachments/assets/96d9641f-8e84-4b31-b5b6-f3a2ccd290da" width="400" align="right"/>
 
 from Powertec:
 The BD4600 combination sander was designed to maximize your workspace, delivering multi-functional sanding and perfection in sanding quality. It comes equipped with a 4 x 36 inch belt sander and 6 inch disc sander. Both are conveniently located to offer an assortment of diverse functions and can be used with the cast aluminum working table and miter gauge, used for high precision angle adjustments. The BD4600 Belt and Disc Sander is stacked with a sturdy, cast iron base that provides stability and minimal vibration while in operation, the BD4600 Belt and Disc Sander by POWERTEC USA is a true essential tool for your workshop.
