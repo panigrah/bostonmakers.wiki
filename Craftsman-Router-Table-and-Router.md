@@ -3,9 +3,11 @@
 
 
 *How to Use*
+
 These are using different routers 
-[Using a Router and Router Table Safely](https://youtu.be/spX2BpulREc?si=6sHsZT9cNi8Or37E)
-[Tips on using a Router and Table](https://youtu.be/jamwRhQTJbA?si=NFi0jaj6lu2Aw4rJ)
+
+* [Using a Router and Router Table Safely](https://youtu.be/spX2BpulREc?si=6sHsZT9cNi8Or37E)
+* [Tips on using a Router and Table](https://youtu.be/jamwRhQTJbA?si=NFi0jaj6lu2Aw4rJ)
 
 
 [Router Manual](https://myturn-prod-attachments.s3.amazonaws.com/3/13/item/2319/file_attachment/attribute_file_attachment3833439761833712719.pdf)
