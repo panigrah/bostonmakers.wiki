@@ -1,4 +1,4 @@
-[<img width="400" alt="palm sander" src="https://github.com/user-attachments/assets/3e23c149-df64-4e2f-a7fd-b8522c69f034" />](https://github.com/user-attachments/assets/3e23c149-df64-4e2f-a7fd-b8522c69f034)
+[<img width="400" alt="palm sander" src="https://github.com/user-attachments/assets/3e23c149-df64-4e2f-a7fd-b8522c69f034" align="right"/>](https://github.com/user-attachments/assets/3e23c149-df64-4e2f-a7fd-b8522c69f034)
 
 Note you can remove the small dust collector and connect it directly to the shop vac. This sands better and reduces dust a lot.
 
