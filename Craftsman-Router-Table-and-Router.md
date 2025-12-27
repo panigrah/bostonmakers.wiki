@@ -1,5 +1,5 @@
-![IMG_0506](https://github.com/user-attachments/assets/9091f8c5-b26b-40fc-8aab-4e754d00c85c)
-![IMG_0518](https://github.com/user-attachments/assets/8294c9c7-c2be-4b99-bef2-21e4b0baaaa9)
+<img src="https://github.com/user-attachments/assets/9091f8c5-b26b-40fc-8aab-4e754d00c85c" width="400">
+<img src="https://github.com/user-attachments/assets/8294c9c7-c2be-4b99-bef2-21e4b0baaaa9" width="400">
 
 
 *How to Use*
