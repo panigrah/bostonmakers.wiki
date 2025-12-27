@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/67cbd409-77d2-4d3f-8239-f3e8d7787373" width="400">
+<img src="https://github.com/user-attachments/assets/67cbd409-77d2-4d3f-8239-f3e8d7787373" width="400" align="right">
 
 The DeWalt DW733 is a popular benchtop thickness planer for small shops, used to smooth and dimension wood by taking light passes with its powerful motor, four-post system for stability, and adjustable cutter head. Usage videos show setup, feeding boards (avoiding snipe), making adjustments with the crank/gauge for thin cuts (1/16" to 1/32"), managing noise/dust (requires collector), and noting benefits like smoother finishes, though it needs good dust extraction and can be loud. 
 
